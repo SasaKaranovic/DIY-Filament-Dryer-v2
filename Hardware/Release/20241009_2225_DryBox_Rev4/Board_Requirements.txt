@@ -1,0 +1,8 @@
+Board Thickness: 1.6mm
+Material: FR4 (or similar)
+Copper: 1oz
+Layers: 2
+Soldermask: Black
+Silkscreen: White
+Surface finish: HASL (Lead Free)
+Tented Vias: Yes
